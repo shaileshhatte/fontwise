@@ -44,9 +44,9 @@
         "@fontsource/atkinson-hyperlegible": "^5.3.0",
         "@fontsource/opendyslexic": "^5.3.0",
         "@mozilla/readability": "^0.6.0",
-        "@playwright/test": "^1.64.1",
-        "eslint": "^10.13.0",
-        "globals": "^17.13.0",
+        "@playwright/test": "^1.65.1",
+        "eslint": "^10.16.0",
+        "globals": "^17.14.0",
         "web-ext": "^10.8.0"
     }
 }
